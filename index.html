@@ -2,76 +2,102 @@
 <html lang="en" data-hosting="paths">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;self&#x27; &#x27;sha256-9uDw/1EzfTQ5pUukZSSz5g1AfNDvA/4lntBd1Cligm0=&#x27; &#x27;sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d&#x27; &#x27;sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src &#x27;self&#x27; https://fonts.gstatic.com; img-src &#x27;self&#x27; data:; connect-src &#x27;self&#x27;; base-uri &#x27;none&#x27;; object-src &#x27;none&#x27;; frame-src &#x27;none&#x27;; form-action &#x27;none&#x27;">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;self&#x27; ; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src &#x27;self&#x27; https://fonts.gstatic.com; img-src &#x27;self&#x27; data:; connect-src &#x27;self&#x27;; base-uri &#x27;none&#x27;; object-src &#x27;none&#x27;; frame-src &#x27;none&#x27;; form-action &#x27;none&#x27;">
   <meta name="referrer" content="no-referrer">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RedRiver Creative Media</title>
-  <meta name="description" content="RedRiver Creative Media is a documentary and video production studio in The Woodlands, Texas. Documentaries, family legacy films, and commissioned work.">
-  <meta name="theme-color" content="#e9e9ea">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RedRiver Creative Media | Media for good. Media for all.</title>
+  <meta name="description" content="RedRiver Creative Media is an independent boutique media creation company. We make documentaries and family films.">
+  <meta name="theme-color" content="#171313">
   <link rel="icon" href="assets/logo/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
   <!-- Link previews. Crawlers need an absolute image URL, so og:image carries the production domain. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="RedRiver Creative Media">
   <meta property="og:title" content="RedRiver Creative Media">
-  <meta property="og:description" content="Documentary and video production studio in The Woodlands, Texas. Documentaries, family legacy films, and commissioned work.">
+  <meta property="og:description" content="RedRiver Creative Media is an independent boutique media creation company. We make documentaries and family films.">
   <meta property="og:url" content="https://redrivercreativemedia.com/">
   <meta property="og:image" content="https://redrivercreativemedia.com/assets/share-card.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="RedRiver Creative Media logo: Media for good and media for all">
   <meta name="twitter:card" content="summary_large_image">
-
-  <!-- Fonts. Playfair Display and Inter come from the existing RedRiver site.
-       IBM Plex Mono = small UI text. Courier Prime = typewriter (matches the
-       Sacrificing Lincoln poster credit line). Cedarville Cursive = scrawl.
-       Bree Serif = the header wordmark (one weight, 400).
-       Only the weights the CSS uses. Cedarville is cut down to the letters of
-       the three Process words (talk, prepare and film, edit and deliver); if
-       those words change, update the text= list. -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=IBM+Plex+Mono&family=Inter:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,800;0,900;1,400&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&text=adefiklmnprtv%20&display=swap">
-
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/hero.css">
-  <link rel="stylesheet" href="css/scenes.css">
-  <link rel="stylesheet" href="css/contact.css">
-  <link rel="stylesheet" href="css/buttons.css">
-  <script src="js/key-feedback.js" defer></script>
-  <!-- Hide the hero's animated parts until the intro starts, so the first paint
-       is not the finished hero followed by a blink (js/scenes/hero.js removes it).
-       Not used when motion is off; the timeout is a safety net. -->
-  <script>
-    (function () {
-      var d = document.documentElement, still = /[?&]motion=off/.test(location.search);
-      d.classList.add('js');
-      try { still = still || localStorage.getItem('rr-motion') === 'off'; } catch (e) {}
-      if (!still && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
-        d.classList.add('pre-intro');
-        setTimeout(function () { d.classList.remove('pre-intro'); }, 4000);
-      }
-    })();
-  </script>
-  <script src="js/links.js" defer></script>
-  <link rel="modulepreload" href="js/main.js">
-  <link rel="modulepreload" href="js/header.js">
-  <link rel="modulepreload" href="js/overlay.js">
-  <link rel="modulepreload" href="js/lib/util.js">
-  <link rel="modulepreload" href="js/lib/marker.js">
-  <link rel="modulepreload" href="js/scenes/hero.js">
-  <link rel="modulepreload" href="js/scenes/redact.js">
-  <link rel="modulepreload" href="js/scenes/collage.js">
-  <link rel="modulepreload" href="js/scenes/typewriter.js">
-  <link rel="modulepreload" href="js/scenes/people.js">
-  <link rel="modulepreload" href="js/scenes/scrawl.js">
-  <link rel="modulepreload" href="js/scenes/contact.js">
-  <!-- The form sends through JavaScript (js/scenes/contact.js), so without it hide the button. -->
-  <noscript><style>.contact__send { display: none !important; }</style></noscript>
+<!-- v15 study. Design review informed by Unslop by Damir Sokolovsky, https://github.com/heydamir/unslop (CC BY 4.0). -->
+  <link rel="stylesheet" href="css/creative.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
 <body>
+<div id="stage"><div id="front"><div id="rr">
+<section id="main-top" aria-label="RedRiver Creative Media">
+<canvas id="view" aria-hidden="true"></canvas>
+<header><a class="brand" href="#main-top" aria-label="RedRiver Creative Media home"><canvas width="940" height="115" id="wordmark"></canvas></a>
+<nav id="nav"><a href="#films">Films</a><a href="#main-services">Services</a><a href="#main-studio">Studio</a><a target="_blank" rel="noopener" href="https://redrivercreativemedia.com/blog/">Blog</a><a href="#contact" aria-haspopup="dialog" aria-controls="enquiry">Contact</a></nav>
+<button id="door" class="door">Only for creatives</button>
+<button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+</header>
+<div id="copy">
+<h1><strong>Media for good.</strong> <br><em>Media for all<span>.</span></em></h1>
+<p>We make documentaries and family films.</p>
+<div class="actions"><a class="solid" href="#films">Explore our films <b><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></b></a><a class="simple" href="#contact" aria-haspopup="dialog" aria-controls="enquiry">Start a project <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+</div>
+<button id="cam" aria-label="Enter the creative homepage through the camera lens"></button>
+<div class="loc"><i></i> Est. 2011</div>
+</section>
+<div id="polished-content">
+<section id="our-story" class="block" aria-labelledby="story-heading">
+<div class="story-copy">
+<h2 id="story-heading">The reporting came first.<br>The films followed.</h2>
+<p>We’re Janelle and Dru Batts. We started out as reporters, reading records, following leads and sitting down with the people closest to the story.</p>
+<p>We’ve worked together since 2011. Today we run RedRiver Creative Media, an independent boutique media creation company.</p>
+</div><div class="portraits"><figure><img alt="Janelle Batts" src="assets/people/janelle.webp"><figcaption>Janelle Batts</figcaption></figure><figure><img alt="Dru Batts" src="assets/people/dru.webp"><figcaption>Dru Batts</figcaption></figure></div></section>
+<section id="films" class="block"><div class="row"><h2>Selected films</h2><a class="simple" target="_blank" rel="noopener" href="https://redrivercreativemedia.com/portfolio/">Full portfolio <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+<div class="films">
+<a class="film feature" style="--ratio:0.76766391" target="_blank" rel="noopener" href="https://redrivercreativemedia.com/portfolio/saving-clayton/"><figure><img src="portfolio/media/saving-clayton.webp" width="1206" height="1571" alt="Saving Clayton documentary poster" decoding="async"></figure><div class="feature-copy"><div class="award"><svg class="wreath" aria-hidden="true" viewBox="0 0 46 42" fill="currentColor"><path d="M22 38 Q0 29 8 8" fill="none" stroke="currentColor" stroke-width="1.2"/><path transform="translate(8 9) rotate(32)" d="M0 1Q-5 -3 -2 -8Q1 -5 0 1Z M0 1Q6 -1 5 -6Q1 -5 0 1Z"/><path transform="translate(6 15) rotate(-18)" d="M0 1Q-5 -3 -2 -8Q1 -5 0 1Z M0 1Q6 -1 5 -6Q1 -5 0 1Z"/><path transform="translate(7 21) rotate(-37)" d="M0 1Q-5 -3 -2 -8Q1 -5 0 1Z M0 1Q6 -1 5 -6Q1 -5 0 1Z"/><path transform="translate(10 27) rotate(-53)" d="M0 1Q-5 -3 -2 -8Q1 -5 0 1Z M0 1Q6 -1 5 -6Q1 -5 0 1Z"/><path transform="translate(15 32) rotate(-68)" d="M0 1Q-5 -3 -2 -8Q1 -5 0 1Z M0 1Q6 -1 5 -6Q1 -5 0 1Z"/><path transform="translate(21 36) rotate(-82)" d="M0 1Q-5 -3 -2 -8Q1 -5 0 1Z M0 1Q6 -1 5 -6Q1 -5 0 1Z"/><g transform="translate(46 0) scale(-1 1)"><path d="M22 38 Q0 29 8 8" fill="none" stroke="currentColor" stroke-width="1.2"/><path transform="translate(8 9) rotate(32)" d="M0 1Q-5 -3 -2 -8Q1 -5 0 1Z M0 1Q6 -1 5 -6Q1 -5 0 1Z"/><path transform="translate(6 15) rotate(-18)" d="M0 1Q-5 -3 -2 -8Q1 -5 0 1Z M0 1Q6 -1 5 -6Q1 -5 0 1Z"/><path transform="translate(7 21) rotate(-37)" d="M0 1Q-5 -3 -2 -8Q1 -5 0 1Z M0 1Q6 -1 5 -6Q1 -5 0 1Z"/><path transform="translate(10 27) rotate(-53)" d="M0 1Q-5 -3 -2 -8Q1 -5 0 1Z M0 1Q6 -1 5 -6Q1 -5 0 1Z"/><path transform="translate(15 32) rotate(-68)" d="M0 1Q-5 -3 -2 -8Q1 -5 0 1Z M0 1Q6 -1 5 -6Q1 -5 0 1Z"/><path transform="translate(21 36) rotate(-82)" d="M0 1Q-5 -3 -2 -8Q1 -5 0 1Z M0 1Q6 -1 5 -6Q1 -5 0 1Z"/></g></svg><div><strong>Best Feature Documentary</strong>Will Rogers Motion Picture Festival, 2023</div></div><h3>Saving Clayton</h3><p>After their grandson Elijah dies, Bill and Lisa Woolley challenge the case against them and fight to see his brother Clayton again.</p><span class="film-link">About the film <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div></a>
+<a class="film" style="--ratio:0.66625000" target="_blank" rel="noopener" href="https://redrivercreativemedia.com/portfolio/sacrificing-lincoln/"><figure><img src="portfolio/media/sacrificing-lincoln.webp" width="1066" height="1600" alt="Sacrificing Lincoln poster with a child silhouetted in a doorway, red title lettering, reporting attribution to Katy Smith, and film credits" decoding="async"></figure><div class="row"><h3>Sacrificing Lincoln</h3><small>In production</small></div><p>Andrew and Gardenia Lochman fight to bring Lincoln home. Journalist Katy Smith investigates the decisions that put their son in state custody.</p></a>
+<a class="film" style="--ratio:0.66625000" target="_blank" rel="noopener" href="https://redrivercreativemedia.com/portfolio/oasis-in-atlanta/"><figure><img src="portfolio/media/oasis-in-atlanta.webp" width="1066" height="1600" alt="Oasis in Atlanta documentary poster" decoding="async"></figure><div class="row"><h3>Oasis in Atlanta</h3><small>Released</small></div><p>Bob Shands opens the family archive to tell how his father, a pastor, helped Atlanta prepare for school desegregation.</p></a>
+<a class="film" style="--ratio:0.73062500" target="_blank" rel="noopener" href="https://redrivercreativemedia.com/portfolio/trans-oklahoma/"><figure><img src="portfolio/media/trans-oklahoma.webp" width="1169" height="1600" alt="Trans Oklahoma documentary poster" decoding="async"></figure><div class="row"><h3>Trans Oklahoma</h3><small>Released</small></div><p>Laura, Lacey, and Zoe tell their own stories of transition, detransition, and the place of faith in their lives.</p></a></div></section>
+<section class="block two" id="main-services"><div><h2>What we make</h2><p class="intro">We work with families, organizations, and educators. There’s no minimum project size.</p><a class="simple" target="_blank" rel="noopener" href="https://redrivercreativemedia.com/blog/what-happens-on-the-first-call/">What to expect on our first call <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+<div>
+<details ><summary>Original documentaries<b></b></summary><p>A question worth pursuing can take years to answer. We follow leads, gather records, and film the people closest to the story, from the first interview through the final cut.</p></details>
+<details open><summary>Family legacy films<b></b></summary><p>The way your dad tells a story is part of the story. We record those conversations and bring in the photographs, letters, and home movies you’ve kept. Your footage stays private unless you say otherwise.</p></details>
+<details ><summary>Commissioned films<b></b></summary><p>Tell us who will be watching and where the film will play. We plan the interviews and shoot, then deliver the main film and the shorter cuts you need.</p></details>
+<details ><summary>Courses and podcasts<b></b></summary><p>We film and edit lessons, conversations, and full seasons. We can add titles and captions and deliver episodes ready for your platform.</p></details></div></section>
+<section class="block two" id="main-studio"><figure class="interview"><img width="1280" height="640" src="portfolio/media/stills/trans-oklahoma/01-zoe-and-janelle.webp" alt="Zoe Hawes and Janelle Batts talk across a round table beside tall windows."><figcaption>Zoe Hawes and Janelle Batts in <cite>Trans Oklahoma</cite></figcaption></figure>
+<div><h2>Behind the camera</h2><p>Janelle leads creative direction and prepares people for interviews. Dru plans the shoot and runs the camera.</p><p>We’re a husband-and-wife team. We cut every film together.</p><a class="simple" target="_blank" rel="noopener" href="https://redrivercreativemedia.com/blog/how-an-edit-comes-together/">How the edit comes together <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></section>
+<footer class="block" id="closing"><div class="finale">
+<h2>Who should we<br>talk to first?</h2>
+<a class="solid" href="#contact" aria-haspopup="dialog" aria-controls="enquiry">Start a conversation <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1385.00 146.00" width="1385" height="146" aria-hidden="true" class="close-brand" aria-label="RedRiver media">
+  <title>RedRiver media</title>
+  <meta name="description" content="RedRiver Creative Media is an independent boutique media creation company. We make documentaries and family films.">
+  <meta name="theme-color" content="#171313">
+  <link rel="icon" href="assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+  <!-- Link previews. Crawlers need an absolute image URL, so og:image carries the production domain. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RedRiver Creative Media">
+  <meta property="og:title" content="RedRiver Creative Media">
+  <meta property="og:description" content="RedRiver Creative Media is an independent boutique media creation company. We make documentaries and family films.">
+  <meta property="og:url" content="https://redrivercreativemedia.com/">
+  <meta property="og:image" content="https://redrivercreativemedia.com/assets/share-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RedRiver Creative Media logo: Media for good and media for all">
+  <meta name="twitter:card" content="summary_large_image">
+  <path fill="currentColor" d="M0 143.4V127.2L6.6 126.6Q12.4 126 12.4 121V28L1 27.4V10.4H55.6Q78.8 10.4 91.2 19Q103.6 27.6 103.6 47.2Q103.6 60.8 96.5 69.6Q89.4 78.4 79.6 82.4Q86.8 85 91 94.6L105.4 126L116.8 126.4V143.4H67.4V127.2L73.2 126.6Q77.8 126 77.8 123Q77.8 121.8 77 120.2L67.6 100.2Q65.4 95.2 62.7 93.1Q60 91 55 91H36.8V125.8L49.8 126.4V143.4ZM36.8 72H54.2Q78.8 72 78.8 50Q78.8 37.4 72.3 33.6Q65.8 29.8 51.4 29.8H36.8Z M177.6 39.8Q192.6 39.8 201.4 47.1Q210.2 54.4 210.2 67.6Q210.2 76.4 206.4 83.1Q202.6 89.8 197 93.6Q191.4 97.4 183.4 99.8Q170 103.8 153.2 103.8Q153.8 114.4 159.8 120.9Q165.8 127.4 178.2 127.4Q190.6 127.4 203 118.6L210.6 134.8Q206.6 138.4 197.1 142.2Q187.6 146 175.4 146Q151 146 139.6 132.5Q128.2 119 128.2 95.4Q128.2 71.8 141.2 55.8Q154.2 39.8 177.6 39.8ZM188.2 69Q188.2 56.8 176.2 56.8Q165 56.8 159 65.7Q153 74.6 152.4 87Q161.2 86.8 168.5 85.5Q175.8 84.2 182 79.7Q188.2 75.2 188.2 69Z M276.4 39.8Q285 39.8 292.8 42.2V22Q292.8 17.6 287.6 17.2L279 16.6V0.8H316.2V122.4Q316.4 127 321.2 127L328.2 127.4V143.4H295.8V131.6L295.2 131.4Q286.2 146 268 146Q245.2 146 236 130.8Q227.6 117 227.6 97Q227.6 71 240.5 55.4Q253.4 39.8 276.4 39.8ZM292.8 112.2V60.4Q285.6 57.2 277.6 57.2Q264.4 57.2 258.3 67.8Q252.2 78.4 252.2 94.8Q252.2 128.4 273.8 128.4Q282 128.4 287.4 123.7Q292.8 119 292.8 112.2Z M341.6 143.4V127.2L348.2 126.6Q354 126 354 121V28L342.6 27.4V10.4H397.2Q420.4 10.4 432.8 19Q445.2 27.6 445.2 47.2Q445.2 60.8 438.1 69.6Q431 78.4 421.2 82.4Q428.4 85 432.6 94.6L447 126L458.4 126.4V143.4H409V127.2L414.8 126.6Q419.4 126 419.4 123Q419.4 121.8 418.6 120.2L409.2 100.2Q407 95.2 404.3 93.1Q401.6 91 396.6 91H378.4V125.8L391.4 126.4V143.4ZM378.4 72H395.8Q420.4 72 420.4 50Q420.4 37.4 413.9 33.6Q407.4 29.8 393 29.8H378.4Z M505.2 42.8V126.8L516.6 127.4V143.4H469V128.2L475.6 127.6Q481.4 127 481.4 121.2V65.6Q481.4 62.2 480.3 61Q479.2 59.8 476.4 59.8L469.4 59.4V42.8ZM480 25.5Q475.8 21.4 475.8 15Q475.8 8.6 480 4.3Q484.2 0 491 0Q497.8 0 502.1 4.3Q506.4 8.6 506.4 15Q506.4 21.4 502.1 25.5Q497.8 29.6 491 29.6Q484.2 29.6 480 25.5Z M587 42.8H629.2V58.4L623 58.8Q619 59.2 617.6 63.6L591.8 143.4H561.2L533.2 63.8Q532.2 61 531.1 60Q530 59 527.4 58.8L521.6 58.4V42.8H568.6V58.8L556.4 59.4L577 125.2H577.4L597.4 59.4L587 58.8Z M690 39.8Q705 39.8 713.8 47.1Q722.6 54.4 722.6 67.6Q722.6 76.4 718.8 83.1Q715 89.8 709.4 93.6Q703.8 97.4 695.8 99.8Q682.4 103.8 665.6 103.8Q666.2 114.4 672.2 120.9Q678.2 127.4 690.6 127.4Q703 127.4 715.4 118.6L723 134.8Q719 138.4 709.5 142.2Q700 146 687.8 146Q663.4 146 652 132.5Q640.6 119 640.6 95.4Q640.6 71.8 653.6 55.8Q666.6 39.8 690 39.8ZM700.6 69Q700.6 56.8 688.6 56.8Q677.4 56.8 671.4 65.7Q665.4 74.6 664.8 87Q673.6 86.8 680.9 85.5Q688.2 84.2 694.4 79.7Q700.6 75.2 700.6 69Z M751 121V65.6Q751 62.4 749.9 61.1Q748.8 59.8 746 59.6L737.6 59V42.8H771.4V57.8Q775 50 782.6 44.9Q790.2 39.8 800.1 39.8Q810 39.8 819 44.2V74L800.4 75.4V66.2Q800.4 62.2 798.4 61.2Q796.2 60.2 793 60.2Q785 60.2 779.9 65.9Q774.8 71.6 774.8 80.4V126.8L792.2 127.6V143.4H738.6V128.2L745.2 127.6Q748.2 127.2 749.6 125.9Q751 124.6 751 121Z"/>
+  <path fill="currentColor" d="M831.8 59V42.8H865.6V55.8Q876.8 39.8 896.3 39.8Q915.8 39.8 922.6 55.8Q933.8 39.8 953 39.8Q967.4 39.8 975.2 48.5Q983 57.2 983 74.6V126.8L994.4 127.4V143.4H946.8V128.2L953.4 127.6Q956.4 127.2 957.7 125.9Q959 124.6 959.2 121.2V79.8Q959.2 68.8 956.7 63.5Q954.2 58.2 945 58.2Q935.8 58.2 930.9 63.8Q926 69.4 926 78.8V126.8L937 127.4V143.4H889.8V128.2L896.4 127.6Q899.4 127.2 900.8 125.9Q902.2 124.6 902.2 121V79.8Q902.2 68.8 899.7 63.5Q897.2 58.2 887.9 58.2Q878.6 58.2 873.8 64Q869 69.8 869 78.4V126.8L879.8 127.4V143.4H832.6V128.2L839.2 127.6Q842.2 127.2 843.6 125.9Q845 124.6 845 121H845.2V65.8Q845.2 62.4 844.1 61.1Q843 59.8 840.2 59.6Z M1058.4 39.8Q1073.4 39.8 1082.2 47.1Q1091 54.4 1091 67.6Q1091 76.4 1087.2 83.1Q1083.4 89.8 1077.8 93.6Q1072.2 97.4 1064.2 99.8Q1050.8 103.8 1034 103.8Q1034.6 114.4 1040.6 120.9Q1046.6 127.4 1059 127.4Q1071.4 127.4 1083.8 118.6L1091.4 134.8Q1087.4 138.4 1077.9 142.2Q1068.4 146 1056.2 146Q1031.8 146 1020.4 132.5Q1009 119 1009 95.4Q1009 71.8 1022 55.8Q1035 39.8 1058.4 39.8ZM1069 69Q1069 56.8 1057 56.8Q1045.8 56.8 1039.8 65.7Q1033.8 74.6 1033.2 87Q1042 86.8 1049.3 85.5Q1056.6 84.2 1062.8 79.7Q1069 75.2 1069 69Z M1157.2 39.8Q1165.8 39.8 1173.6 42.2V22Q1173.6 17.6 1168.4 17.2L1159.8 16.6V0.8H1197V122.4Q1197.2 127 1202 127L1209 127.4V143.4H1176.6V131.6L1176 131.4Q1167 146 1148.8 146Q1126 146 1116.8 130.8Q1108.4 117 1108.4 97Q1108.4 71 1121.3 55.4Q1134.2 39.8 1157.2 39.8ZM1173.6 112.2V60.4Q1166.4 57.2 1158.4 57.2Q1145.2 57.2 1139.1 67.8Q1133 78.4 1133 94.8Q1133 128.4 1154.6 128.4Q1162.8 128.4 1168.2 123.7Q1173.6 119 1173.6 112.2Z M1258.8 42.8V126.8L1270.2 127.4V143.4H1222.6V128.2L1229.2 127.6Q1235 127 1235 121.2V65.6Q1235 62.2 1233.9 61Q1232.8 59.8 1230 59.8L1223 59.4V42.8ZM1233.6 25.5Q1229.4 21.4 1229.4 15Q1229.4 8.6 1233.6 4.3Q1237.8 0 1244.6 0Q1251.4 0 1255.7 4.3Q1260 8.6 1260 15Q1260 21.4 1255.7 25.5Q1251.4 29.6 1244.6 29.6Q1237.8 29.6 1233.6 25.5Z M1373.6 46.8V121.2Q1373.6 124.4 1374.7 125.6Q1375.8 126.8 1378.6 127L1385 127.4V143.4H1353.2V131.8L1352.6 131.6Q1342.6 146 1325.2 146Q1304.8 146 1295 133Q1285.2 120 1285.2 97.4Q1285.2 70.2 1298.4 55Q1311.6 39.8 1338 39.8Q1355 39.8 1373.6 46.8ZM1350.4 111.6V59.8Q1344.8 57.2 1335 57.2Q1321.6 57.2 1315.6 68Q1309.6 78.8 1309.6 96.6Q1309.6 129 1330.4 129Q1339.2 129 1344.8 123.7Q1350.4 118.4 1350.4 111.6Z"/>
+</svg>
+
+<div class="row"><small><i class="tally" aria-hidden="true"></i>© 2026 RedRiver Creative Media</small><a class="simple" href="#main-top">Back to top <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21V3m-7 7 7 7"/></svg></a></div></footer></div><div hidden><img src="assets/home/camera.jpg" id="camera"><img src="assets/home/barrel.jpg" id="barrel"><img src="assets/home/chip.jpg" id="chip"><img src="assets/home/brand.jpg" id="brand"></div></div></div><dialog id="enquiry" aria-labelledby="enquiry-title">
+ <button type="button" id="dismiss" aria-label="Close contact form">×</button>
+ <h2 id="enquiry-title">Tell us your story</h2>
+ <form id="enquiry-form" method="dialog">
+ <label>Your email<input type="email" required autocomplete="email" placeholder="you@example.com"></label>
+ <label>What would you like to film?<textarea required rows="4"></textarea></label>
+ <button type="submit">Check message</button>
+ <p role="status">Preview only. Nothing will be sent.</p>
+ </form>
+</dialog>
+<div id="creative" class="js" inert>
   <a class="skip-link mono" href="#contact">Skip to contact</a>
 
   <!-- Global layers ------------------------------------------------------ -->
@@ -89,7 +115,7 @@
     <!-- Blog and portfolio: separate pages (blog/, portfolio/), ready for their own
          subdomains (js/links.js). -->
     <nav class="site-header__tabs mono" aria-label="Blog and portfolio">
-      <a data-link="blog" href="blog/">Blog</a><a data-link="portfolio" href="portfolio/">Portfolio</a>
+      <a data-link="blog" target="_blank" rel="noopener" href="https://redrivercreativemedia.com/blog/">Blog</a><a data-link="portfolio" target="_blank" rel="noopener" href="https://redrivercreativemedia.com/portfolio/">Portfolio</a><button class="return" type="button" aria-label="Put it back, return to the main homepage">Put it back</button>
     </nav>
     <nav class="site-header__nav mono" aria-label="Primary">
       <a href="#studio">Studio</a>
@@ -116,11 +142,11 @@
     </nav>
     <nav aria-label="Blog and portfolio">
       <ul class="site-menu__pages">
-        <li><a data-link="blog" href="blog/">Blog</a></li>
-        <li><a data-link="portfolio" href="portfolio/">Portfolio</a></li>
+        <li><a data-link="blog" target="_blank" rel="noopener" href="https://redrivercreativemedia.com/blog/">Blog</a></li>
+        <li><a data-link="portfolio" target="_blank" rel="noopener" href="https://redrivercreativemedia.com/portfolio/">Portfolio</a></li>
       </ul>
     </nav>
-    <button class="site-menu__motion mono" type="button" aria-pressed="false">Reduce motion<span class="site-menu__note"></span></button>
+    <button class="return" type="button" aria-label="Put it back, return to the main homepage">Put it back</button><button class="site-menu__motion mono" type="button" aria-pressed="false">Reduce motion<span class="site-menu__note"></span></button>
     <button class="site-menu__close mono" type="button">Close</button>
   </div>
   <p class="sr-only" id="motion-status" role="status" aria-live="polite"></p>
@@ -135,7 +161,7 @@
   </nav>
   <p class="sr-only" id="section-key-status" role="status" aria-live="polite"></p>
 
-  <main>
+  <main id="reel" tabindex="-1" aria-label="Creative homepage">
 
     <!-- 00 HERO: minimal ------------------------------------------------- -->
     <section class="hero" id="top" data-label="00 Intro" aria-label="Introduction" tabindex="-1">
@@ -149,21 +175,24 @@
         </svg>
 
         <h1 class="hero__logo">
-          <img src="assets/logo/logo-dark.webp" width="1600" height="248"
-               alt="RedRiver Creative Media. Media for good and media for all.">
+          <span class="sr-only">RedRiver Creative Media. Media for good. Media for all.</span>
+          <span class="hero__lockup" aria-hidden="true">
+            <span class="hero__word"><span class="hero__word-rr">RedRiver</span><span class="hero__word-red">media</span></span>
+            <span class="hero__tag">Media for good. <em>Media for <i>all.</i></em></span>
+          </span>
         </h1>
 
-        <p class="hero__line">Documentaries, family legacy films, and commissioned work.</p>
+        <p class="hero__line">An independent boutique media creation company.</p>
 
         <div class="hero__meta mono">
-          <p data-split>Documentary and video production</p>
-          <p class="hero__meta-row"><span data-split>Independent studio</span><span data-split>Since 2011</span></p>
+          <p data-split>Documentaries and family films</p>
+          <p class="hero__meta-row"><span data-split>Courses &amp; podcasts</span><span data-split>Since 2011</span></p>
         </div>
 
         <dl class="hero__credits mono">
           <div><dt data-split>Creative direction</dt><dd data-split>Janelle Batts</dd></div>
           <div><dt data-split>Production</dt><dd data-split>Dru Batts</dd></div>
-          <div><dt data-split>Based in</dt><dd data-split>The Woodlands, Texas</dd></div>
+          <div><dt data-split>Editing</dt><dd data-split>Dru &amp; Janelle</dd></div>
         </dl>
 
         <p class="hero__rec mono"><span class="rec-dot" aria-hidden="true"></span>REC <span data-timecode>01:00:00:00</span></p>
@@ -195,7 +224,7 @@
         <path class="set-ground" d="M0 299.5 H600" />
       </svg>
 
-      <p class="hero__cue mono" aria-hidden="true">Scroll</p>
+      <a class="hero__cue mono" href="#studio">Scroll</a>
       <div class="wipe wipe--out" aria-hidden="true"></div>
     </section>
 
@@ -208,10 +237,10 @@
         </header>
         <h2 id="redact-title" class="sr-only">About the studio</h2>
         <!-- .x = gets redacted. .k = stays visible. Edit freely. -->
-        <p><span class="x">RedRiver Creative Media is an independent documentary company in The Woodlands, Texas. We are Dru and Janelle, husband and wife, working together since 2011.</span> <span class="k">We started as reporters.</span> <span class="x">The work began as investigative writing in Oklahoma and Texas, long before any of it was filmed.</span> <span class="k">The reporting came first.</span> <span class="x">The films followed.</span></p>
+        <p><span class="x">RedRiver Creative Media is an independent boutique media creation company. We’re Dru and Janelle Batts, a husband-and-wife team working together since 2011.</span> <span class="k">We started as reporters.</span> <span class="x">We followed leads, read records, and interviewed people long before we filmed them.</span> <span class="k">The reporting came first.</span> <span class="x">The films followed.</span></p>
         <p><span class="x">We make documentaries for public release, private family archives, and commissioned films.</span> <span class="k">Some lives</span> <span class="x">leave behind photographs, letters, a voice on an old recording. A family legacy film keeps them in one place, because a life like that</span> <span class="k">should not go unrecorded.</span></p>
-        <p><span class="x">The two of us lead every project, and a family's footage stays private unless the family says otherwise. There is no minimum project size. The promise is the one on our logo:</span> <span class="k">Media for good,</span> <span class="x">at an honest scope,</span> <span class="k k--red">and media for all.</span></p>
-        <footer class="redact__folio mono" aria-hidden="true">Est. 2011 / The Woodlands, Texas</footer>
+        <p><span class="x">The two of us lead every project, and a family's footage stays private unless the family says otherwise. There is no minimum project size. Our motto is simple.</span> <span class="k">Media for good.</span> <span class="k k--red">Media for all.</span></p>
+        <footer class="redact__folio mono" aria-hidden="true">Est. 2011</footer>
       </article>
       <div class="redact__scan" aria-hidden="true"></div>
     </section>
@@ -235,12 +264,12 @@
 
         <article class="plate">
           <figure class="plate__fig">
-            <img src="assets/films/saving-clayton.webp" width="1206" height="1571" alt="Saving Clayton documentary poster" loading="lazy">
+            <img src="portfolio/media/saving-clayton.webp" width="1206" height="1571" alt="Saving Clayton documentary poster" loading="lazy">
             <span class="photocopy"></span>
           </figure>
           <div class="plate__copy">
             <p class="mono plate__folio">Plate 01 / 2023 / Award winner</p>
-            <h3>Saving Clayton</h3>
+            <h3><a target="_blank" rel="noopener" href="https://redrivercreativemedia.com/portfolio/saving-clayton/">Saving Clayton</a></h3>
             <p class="plate__caption">An Oklahoma family's grief becomes a fight to be heard.</p>
             <ul class="plate__credits mono">
               <li>Best Feature Documentary and finalist for Top Film of the Festival, Will Rogers Motion Picture Festival, 2023</li>
@@ -253,12 +282,12 @@
 
         <article class="plate plate--low">
           <figure class="plate__fig">
-            <img src="assets/films/trans-oklahoma.webp" width="1169" height="1600" alt="Trans Oklahoma documentary poster" loading="lazy">
+            <img src="portfolio/media/trans-oklahoma.webp" width="1169" height="1600" alt="Trans Oklahoma documentary poster" loading="lazy">
             <span class="photocopy"></span>
           </figure>
           <div class="plate__copy">
             <p class="mono plate__folio">Plate 02 / Released</p>
-            <h3>Trans Oklahoma</h3>
+            <h3><a target="_blank" rel="noopener" href="https://redrivercreativemedia.com/portfolio/trans-oklahoma/">Trans Oklahoma</a></h3>
             <p class="plate__sub">Dark Sides of the Rainbow</p>
             <p class="plate__caption">Personal accounts of transition, detransition, family relationships and Christian faith.</p>
             <ul class="plate__credits mono"><li>Director Janelle Batts</li><li>Director of photography Kevin Batts</li><li>A RedRiver Creative Media production</li></ul>
@@ -267,12 +296,12 @@
 
         <article class="plate">
           <figure class="plate__fig">
-            <img src="assets/films/oasis-in-atlanta.webp" width="1066" height="1600" alt="Oasis in Atlanta documentary poster" loading="lazy">
+            <img src="portfolio/media/oasis-in-atlanta.webp" width="1066" height="1600" alt="Oasis in Atlanta documentary poster" loading="lazy">
             <span class="photocopy"></span>
           </figure>
           <div class="plate__copy">
             <p class="mono plate__folio">Plate 03 / Released</p>
-            <h3>Oasis in Atlanta</h3>
+            <h3><a target="_blank" rel="noopener" href="https://redrivercreativemedia.com/portfolio/oasis-in-atlanta/">Oasis in Atlanta</a></h3>
             <p class="plate__caption">A pastor, his son, and a family archive of Atlanta's civil rights years.</p>
             <ul class="plate__credits mono"><li>RedRiver: production, direction, camera, edit</li><li>Co-credited with Oasis Films and Paris Campaigns</li></ul>
           </div>
@@ -280,12 +309,12 @@
 
         <article class="plate plate--feature">
           <figure class="plate__fig">
-            <img src="assets/films/sacrificing-lincoln.webp" width="1066" height="1600" alt="Sacrificing Lincoln poster with a child silhouetted in a doorway, red title lettering, reporting attribution to Katy Smith, and film credits" loading="lazy">
+            <img src="portfolio/media/sacrificing-lincoln.webp" width="1066" height="1600" alt="Sacrificing Lincoln poster with a child silhouetted in a doorway, red title lettering, reporting attribution to Katy Smith, and film credits" loading="lazy">
             <span class="photocopy"></span>
           </figure>
           <div class="plate__copy">
             <p class="mono plate__folio">Plate 04 / In production</p>
-            <h3 class="is-red">Sacrificing Lincoln</h3>
+            <h3 class="is-red"><a target="_blank" rel="noopener" href="https://redrivercreativemedia.com/portfolio/sacrificing-lincoln/">Sacrificing Lincoln</a></h3>
             <p class="plate__caption">A family's separation. A journalist's investigation. Questions of accountability in child welfare.</p>
             <ul class="plate__credits mono"><li>RedRiver: production, camera, edit</li><li>Directors Kevin Batts and Katy Smith</li><li>Story producer Janelle Batts</li></ul>
           </div>
@@ -372,24 +401,24 @@
             <label for="c-company">company</label>
             <input id="c-company" name="company" type="text" tabindex="-1" autocomplete="off">
           </div>
-          <button class="contact__send" type="submit">send</button>
+          <button class="contact__send" type="submit">test form</button>
           <p class="contact__status" id="c-status" role="status" aria-live="polite"></p>
           <noscript><p class="contact__noscript mono">This form needs JavaScript to send a message.</p></noscript>
         </form>
         <p class="contact__hint mono" aria-hidden="true"><span class="hint--touch">tap to write</span><span class="hint--keys">type to write</span></p>
-        <nav class="contact__pages mono" aria-label="Explore more">
-          <a data-link="blog" href="blog/">Blog</a>
-          <a data-link="portfolio" href="portfolio/">Portfolio</a>
+        <nav class="contact__pages mono" aria-label="Explore more"><a target="_blank" rel="noopener" href="https://redrivercreativemedia.com/#contact">Live contact form</a>
+          <a data-link="blog" target="_blank" rel="noopener" href="https://redrivercreativemedia.com/blog/">Blog</a>
+          <a data-link="portfolio" target="_blank" rel="noopener" href="https://redrivercreativemedia.com/portfolio/">Portfolio</a>
         </nav>
       </div>
     </section>
 
-  </main>
+  </main></div><div id="light" aria-hidden="true"></div><button id="skip" hidden>Skip</button></div>
+  <script src="js/vendor/gsap.min.js"></script>
 
-  <!-- GSAP 3.12.5 and ScrollTrigger, served from this site. The integrity values are the
-       published 3.12.5 hashes, so a changed or corrupted file will not run. -->
-  <script src="js/vendor/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt"></script>
-  <script src="js/vendor/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d"></script>
-  <script type="module" src="js/main.js"></script>
+  <script src="js/creative.js"></script>
+
+  <script src="js/home.js"></script>
+
 </body>
 </html>
